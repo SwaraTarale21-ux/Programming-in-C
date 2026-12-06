@@ -1,15 +1,15 @@
 # Programming in C
 
-Practical files and PDFs organized by lab.
+- **Institute:** Symbiosis Institute of Technology, Nagpur
+- **Course Code:** TEE7300 / 0705210101
+- **Academic Year:** 2026-27 | **Semester:** I
+- **Batch:** 2026-30 | **Credits:** 4
+- **Course Coordinator:** Dr. Monali Gulhane
 
-## Lab sequence
-- Lab 1
-- Lab 2
-- Lab 3
-- Lab 4
-- Lab 5
-- Lab 6
-- Lab 7
-- Lab  8
+## About the Repository
+Practical C programs (Lab 1 to Lab 8) completed as part of the Programming in C coursework.
 
-PDFs will be added to their corresponding lab folders.
+## Instructions
+Download the required `.c` source files and compile/run them using a standard C compiler (e.g., GCC).
+```[cite: 6]
+
